@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TAMBANG ORBIT v3 — game eksplorasi luar angkasa: kapal salvage KUNTUL menderek Kapsul Data emas ke Kilang di Orbit Maru.">
+<title>TAMBANG ORBIT v3 — Kapal Salvage KUNTUL</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: "Segoe UI", Verdana, sans-serif; }
+  #stage { position: relative; width: 1280px; height: 800px; }
+  canvas { display: block; width: 1280px; height: 800px; background: #070818;
+           border: 1px solid #2a2f55; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+          color: #8b93b8; font-size: 12px; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hint">WASD / panah = thrust &nbsp;·&nbsp; E = grapple &nbsp;·&nbsp; Q = pindai &nbsp;·&nbsp; klik = tandai rute &nbsp;·&nbsp; R = ulangi</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
